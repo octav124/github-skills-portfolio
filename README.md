@@ -21,9 +21,32 @@ Hands-on summary of the Git, GitHub collaboration, cloud development, and reposi
 
 ---
 
-## Workflow Highlights
+## Visual Workflow & Code Highlights
 
-### Cloud Development with Codespaces
+### 1. GitHub Flow, Pull Requests & Conflict Resolution
+Practiced the end-to-end branching, PR review, and merge conflict resolution lifecycle across local Git and GitHub.
+
+```mermaid
+gitGraph
+    commit id: "Initial commit"
+    branch feature-update
+    checkout feature-update
+    commit id: "Add feature changes"
+    commit id: "Apply PR review suggestion"
+    checkout main
+    commit id: "Parallel update on main"
+    merge feature-update id: "Resolve conflict & merge PR"
+```
+
+```diff
+<<<<<<< HEAD
+- Status: Draft — awaiting review
+=======
++ Status: Ready — reviewed and approved via PR
+>>>>>>> feature-update
+```
+
+### 2. Cloud Development with Codespaces
 Configured a custom dev container with extensions and startup scripts, then tested and pushed changes directly from the browser environment.
 
 ```mermaid
@@ -35,18 +58,22 @@ flowchart LR
     E --> F["Stage, Commit & Push to GitHub"]
 ```
 
-### Pull Request Reviews & Conflict Resolution
-Practiced reviewing diffs, applying inline code suggestions, and resolving overlapping branch edits (`<<<<<<<` / `>>>>>>>`) before merging into `main`.
+### 3. Static Publishing with GitHub Pages & Jekyll
+Structured content directories and configured `_config.yml` to build and deploy a live static blog directly from a repository branch.
 
 ```mermaid
 flowchart LR
-    A["Feature Branch"] --> B["Open Pull Request"]
-    B --> C["Peer Review & Inline Suggestions"]
-    C --> D{"Merge Conflict?"}
-    D -- "Yes" --> E["Resolve Conflict Markers & Commit"]
-    D -- "No" --> F["Approve & Merge into main"]
-    E --> F
+    A["_config.yml + _posts/*.md"] --> B["Push to GitHub Branch"]
+    B --> C["Jekyll Static Build"]
+    C --> D["Live GitHub Pages Site"]
 ```
+
+### 4. Structured Technical Communication in Markdown
+Used GitHub-flavored Markdown syntax—task lists, fenced code blocks, tables, and collapsible sections—to keep documentation readable and actionable:
+
+- [x] Organize docs with semantic headings and tables
+- [x] Share reusable code snippets in PR reviews
+- [x] Keep long changelogs clean with `<details>` toggles
 
 ---
 
