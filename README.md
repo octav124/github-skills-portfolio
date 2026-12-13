@@ -7,9 +7,21 @@ I completed 8 GitHub Skills courses to learn Git and GitHub workflows from scrat
 
 **My own projects:** [`syshealth`](https://github.com/octav124/syshealth), a Linux CLI tool for checking system health.
 
----
+<!-- PASTE congrats.PNG HERE -->
 
-<!-- Drag and drop congrats.PNG right here -->
+> The diagrams below are my own summaries of the workflows, not project work.
+
+```mermaid
+gitGraph
+    commit id: "Initial commit"
+    branch feature-update
+    checkout feature-update
+    commit id: "Add feature changes"
+    commit id: "Apply PR review suggestion"
+    checkout main
+    commit id: "Parallel update on main"
+    merge feature-update id: "Resolve conflict & merge PR"
+```
 
 ## Courses
 
@@ -31,8 +43,6 @@ I completed 8 GitHub Skills courses to learn Git and GitHub workflows from scrat
 - **Branch protection:** Branch protection can be set up so that even the repo owner has to go through a Pull Request instead of pushing straight to `main`. It felt strict at first, but it makes sense once you see how easy it is to break a working branch by accident.
 
 ## Workflow Summaries
-
-> The diagrams below are my own summaries of the workflows, not project work.
 
 ### Merge conflicts
 
@@ -119,7 +129,7 @@ flowchart LR
 
 - Added a `.gitignore`, branch protection, `CONTRIBUTING.md`, `CODEOWNERS`, issue templates, and a `SECURITY.md`.
 
-<!-- Drag and drop repomanag.PNG right here -->
+<!-- PASTE repomanag.PNG HERE -->
 </details>
 
 ## What's Next
