@@ -7,6 +7,8 @@ I completed 8 GitHub Skills courses to learn Git and GitHub workflows from scrat
 
 **My own projects:** [`syshealth`](https://github.com/octav124/syshealth), a Linux CLI tool for checking system health.
 
+<img width="929" height="276" alt="congrats" src="https://github.com/user-attachments/assets/c9947d7b-6293-4093-b97e-56e6ac18e32e" />
+
 > The diagrams below are my own summaries of the workflows, not project work.
 
 ```mermaid
@@ -126,9 +128,11 @@ flowchart LR
 <summary><strong>8. Introduction to Repository Management</strong></summary>
 
 - Added a `.gitignore`, branch protection, `CONTRIBUTING.md`, `CODEOWNERS`, issue templates, and a `SECURITY.md`.
+
+<img width="934" height="385" alt="repomanag" src="https://github.com/user-attachments/assets/00b33ce9-a998-462c-b41f-e24207bdf480" />
+
 </details>
 
 ## What's Next
 
 Finishing the **Cisco Networking Basics** course and building `sysnet`, a lightweight Linux CLI tool (companion to [`syshealth`](https://github.com/octav124/syshealth)) for diagnosing local network, DNS, and routing issues.
-````[cite: 3]
