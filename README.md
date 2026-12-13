@@ -131,4 +131,4 @@ flowchart LR
 ## What's Next
 
 Finishing the **Cisco Networking Basics** course and building `sysnet`, a lightweight Linux CLI tool (companion to [`syshealth`](https://github.com/octav124/syshealth)) for diagnosing local network, DNS, and routing issues.
-ding README (1).md…]()
+````[cite: 3]
