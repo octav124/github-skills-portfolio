@@ -21,19 +21,32 @@ Hands-on summary of the Git, GitHub collaboration, cloud development, and reposi
 
 ---
 
-## Highlights & Screenshots
+## Workflow Highlights
 
 ### Cloud Development with Codespaces
 Configured a custom dev container with extensions and startup scripts, then tested and pushed changes directly from the browser environment.
 
-<!-- Drag and drop your Codespaces or Mona completion screenshot here -->
-![Codespaces Environment](assets/codespaces-preview.png)
+```mermaid
+flowchart LR
+    A["GitHub Repository"] --> B["Launch Codespace"]
+    B --> C["Load devcontainer.json<br/>(Image, Features, Extensions)"]
+    C --> D["Run Setup / Post-Create Script"]
+    D --> E["Edit & Test in Cloud VS Code"]
+    E --> F["Stage, Commit & Push to GitHub"]
+```
 
 ### Pull Request Reviews & Conflict Resolution
 Practiced reviewing diffs, applying inline code suggestions, and resolving overlapping branch edits (`<<<<<<<` / `>>>>>>>`) before merging into `main`.
 
-<!-- Drag and drop a PR review / merge conflict / GitHub Pages screenshot here -->
-![Pull Request & Merge Workflow](assets/pr-workflow.png)
+```mermaid
+flowchart LR
+    A["Feature Branch"] --> B["Open Pull Request"]
+    B --> C["Peer Review & Inline Suggestions"]
+    C --> D{"Merge Conflict?"}
+    D -- "Yes" --> E["Resolve Conflict Markers & Commit"]
+    D -- "No" --> F["Approve & Merge into main"]
+    E --> F
+```
 
 ---
 
@@ -42,71 +55,71 @@ Practiced reviewing diffs, applying inline code suggestions, and resolving overl
 <details>
 <summary><strong>1. Introduction to GitHub</strong> — Click to expand</summary>
 
-* Learned about GitHub, repositories, branches, commits, and pull requests.
-* Created a branch, a commit, and a pull request.
-* Merged a pull request and made my first contribution.
+- Learned about GitHub, repositories, branches, commits, and pull requests.
+- Created a branch, a commit, and a pull request.
+- Merged a pull request and made my first contribution.
 </details>
 
 <details>
 <summary><strong>2. Communicate Using Markdown</strong> — Click to expand</summary>
 
-* Added headings to organize content.
-* Added a task list to a project plan.
-* Saved a code snippet in a review for future use.
-* Added an image to enhance documentation.
-* Created and published a complete blog post using Markdown syntax.
+- Added headings to organize content.
+- Added a task list to a project plan.
+- Saved a code snippet in a review for future use.
+- Added an image to enhance documentation.
+- Created and published a complete blog post using Markdown syntax.
 </details>
 
 <details>
 <summary><strong>3. GitHub Pages</strong> — Click to expand</summary>
 
-* Enabled GitHub Pages on a repository.
-* Selected a site theme using `_config.yml`.
-* Learned proper directory structure and file naming conventions in Jekyll.
-* Created and deployed a blog post with Jekyll and GitHub Pages.
+- Enabled GitHub Pages on a repository.
+- Selected a site theme using `_config.yml`.
+- Learned proper directory structure and file naming conventions in Jekyll.
+- Created and deployed a blog post with Jekyll and GitHub Pages.
 </details>
 
 <details>
 <summary><strong>4. Introduction to Git</strong> — Click to expand</summary>
 
-* Configured Git and understood version control principles.
-* Created repositories, staged changes, and made commits.
-* Explored project history and compared file changes.
-* Worked with branches for safe experimentation.
-* Learned collaboration concepts and Git hosting services.
+- Configured Git and understood version control principles.
+- Created repositories, staged changes, and made commits.
+- Explored project history and compared file changes.
+- Worked with branches for safe experimentation.
+- Learned collaboration concepts and Git hosting services.
 </details>
 
 <details>
 <summary><strong>5. Review Pull Requests</strong> — Click to expand</summary>
 
-* Opened a pull request for proposed changes.
-* Learned how to assign pull requests for review.
-* Left a review and suggested inline changes on a pull request.
-* Applied suggested changes to a pull request.
-* Merged a pull request after incorporating feedback.
+- Opened a pull request for proposed changes.
+- Learned how to assign pull requests for review.
+- Left a review and suggested inline changes on a pull request.
+- Applied suggested changes to a pull request.
+- Merged a pull request after incorporating feedback.
 </details>
 
 <details>
 <summary><strong>6. Resolve Merge Conflicts</strong> — Click to expand</summary>
 
-* Identified overlapping changes between branches preventing automatic merges.
-* Inspected conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`) to compare diverging edits.
-* Resolved conflicts cleanly and committed the merged result.
+- Identified overlapping changes between branches preventing automatic merges.
+- Inspected conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`) to compare diverging edits.
+- Resolved conflicts cleanly and committed the merged result.
 </details>
 
 <details>
 <summary><strong>7. Code with Codespaces</strong> — Click to expand</summary>
 
-* Created a codespace and pushed code to the repository from the cloud environment.
-* Used custom images, features, extensions, and scripts inside the dev container.
-* Test-ran the environment from the perspective of an onboarding developer.
+- Created a codespace and pushed code to the repository from the cloud environment.
+- Used custom images, features, extensions, and scripts inside the dev container.
+- Test-ran the environment from the perspective of an onboarding developer.
 </details>
 
 <details>
 <summary><strong>8. Introduction to Repository Management</strong> — Click to expand</summary>
 
-* Protected the codebase from accidental mistakes with `.gitignore` and branch protections.
-* Set clear contribution guidelines with `CONTRIBUTING.md` and `CODEOWNERS`.
-* Established community standards with a Code of Conduct and structured issue templates.
-* Prepared for security challenges by enabling automated scanning and providing safe vulnerability reporting procedures.
+- Protected the codebase from accidental mistakes with `.gitignore` and branch protections.
+- Set clear contribution guidelines with `CONTRIBUTING.md` and `CODEOWNERS`.
+- Established community standards with a Code of Conduct and structured issue templates.
+- Prepared for security challenges by enabling automated scanning and providing safe vulnerability reporting procedures.
 </details>
