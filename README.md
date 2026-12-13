@@ -5,22 +5,11 @@
 
 I completed 8 GitHub Skills courses to learn Git and GitHub workflows from scratch. This repo is my learning log: what I practiced, what I found tricky, and my own summaries of how each workflow works.
 
-<img src="images/congrats.PNG" alt="GitHub Skills completion message" width="500">
+**My own projects:** [`syshealth`](https://github.com/octav124/syshealth), a Linux CLI tool for checking system health.
 
-> The diagrams below are my own summaries of the workflows, not project work.
+---
 
-```mermaid
-%%{init: {'gitGraph': {'rotateCommitLabel': false}}}%%
-gitGraph
-    commit id: "start"
-    branch feature
-    checkout feature
-    commit id: "change"
-    commit id: "review fix"
-    checkout main
-    commit id: "main update"
-    merge feature id: "merge PR"
-```
+<!-- Drag and drop congrats.PNG right here -->
 
 ## Courses
 
@@ -42,6 +31,8 @@ gitGraph
 - **Branch protection:** Branch protection can be set up so that even the repo owner has to go through a Pull Request instead of pushing straight to `main`. It felt strict at first, but it makes sense once you see how easy it is to break a working branch by accident.
 
 ## Workflow Summaries
+
+> The diagrams below are my own summaries of the workflows, not project work.
 
 ### Merge conflicts
 
@@ -128,10 +119,9 @@ flowchart LR
 
 - Added a `.gitignore`, branch protection, `CONTRIBUTING.md`, `CODEOWNERS`, issue templates, and a `SECURITY.md`.
 
-<img src="images/repomanag.PNG" alt="Repository management course completion" width="500">
+<!-- Drag and drop repomanag.PNG right here -->
 </details>
 
 ## What's Next
 
 Finishing the **Cisco Networking Basics** course and building `sysnet`, a lightweight Linux CLI tool (companion to [`syshealth`](https://github.com/octav124/syshealth)) for diagnosing local network, DNS, and routing issues.
- README (2).md…]()
