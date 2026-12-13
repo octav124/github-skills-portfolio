@@ -5,9 +5,7 @@
 
 I completed 8 GitHub Skills courses to learn Git and GitHub workflows from scratch. This repo is my learning log: what I practiced, what I found tricky, and my own summaries of how each workflow works.
 
-**My own projects:** [`syshealth`](https://github.com/octav124/syshealth), a Linux CLI tool for checking system health.
-
-<!-- PASTE congrats.PNG HERE -->
+<img width="929" height="276" alt="congrats" src="https://github.com/user-attachments/assets/41d5ab48-428c-4d96-8d58-0b33fc728748" />
 
 > The diagrams below are my own summaries of the workflows, not project work.
 
@@ -129,7 +127,8 @@ flowchart LR
 
 - Added a `.gitignore`, branch protection, `CONTRIBUTING.md`, `CODEOWNERS`, issue templates, and a `SECURITY.md`.
 
-<!-- PASTE repomanag.PNG HERE -->
+<img width="934" height="385" alt="repomanag" src="https://github.com/user-attachments/assets/82488025-866b-4ccd-9240-15cc07716e8d" />
+
 </details>
 
 ## What's Next
